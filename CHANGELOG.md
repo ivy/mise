@@ -1,5 +1,37 @@
 # Changelog
 
+## [2026.3.4](https://github.com/jdx/mise/compare/v2026.3.3..v2026.3.4) - 2026-03-06
+
+### 🚀 Features
+
+- **(github)** keep exe extensions on Windows by @iki in [#8424](https://github.com/jdx/mise/pull/8424)
+
+### 🐛 Bug Fixes
+
+- **(installer)** error if MISE_INSTALL_PATH is a directory by @jdx in [#8468](https://github.com/jdx/mise/pull/8468)
+- **(prepare)** resolve sources/outputs relative to `dir` when set by @jdx in [#8472](https://github.com/jdx/mise/pull/8472)
+- **(schema)** support structured objects in task depends by @risu729 in [#8463](https://github.com/jdx/mise/pull/8463)
+- handle scoped npm package names without backend prefix by @jdx in [#8477](https://github.com/jdx/mise/pull/8477)
+
+### New Contributors
+
+- @iki made their first contribution in [#8424](https://github.com/jdx/mise/pull/8424)
+
+### 📦 Aqua Registry Updates
+
+#### New Packages (3)
+
+- [`datadog-labs/pup`](https://github.com/datadog-labs/pup)
+- [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk)
+- [`yashikota/exiftool-go`](https://github.com/yashikota/exiftool-go)
+
+#### Updated Packages (4)
+
+- [`mozilla/sccache`](https://github.com/mozilla/sccache)
+- [`owenlamont/ryl`](https://github.com/owenlamont/ryl)
+- [`technicalpickles/envsense`](https://github.com/technicalpickles/envsense)
+- [`weaviate/weaviate`](https://github.com/weaviate/weaviate)
+
 ## [2026.3.3](https://github.com/jdx/mise/compare/v2026.3.2..v2026.3.3) - 2026-03-04
 
 ### 🐛 Bug Fixes
